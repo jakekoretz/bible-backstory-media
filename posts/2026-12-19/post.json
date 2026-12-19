@@ -1,7 +1,11 @@
 {
- "date": "2026-12-19",
- "verse": "Matthew 1:21",
- "palette": "Sat \u00b7 Slate",
- "status": "approved",
- "note": "Auto-built by 5:41 PM prep run"
+  "date": "2026-12-19",
+  "verse": "Matthew 1:21",
+  "palette": "Sat · Slate",
+  "status": "posted",
+  "note": "Instagram publish returned 'action is blocked' but /media confirmed the post live; not retried.",
+  "posted_at": "2026-12-19T12:11:23+0000",
+  "instagram_media_id": "18064937003815428",
+  "instagram_permalink": "https://www.instagram.com/p/DhITFBYNzWU/",
+  "facebook_post_id": "1472642912605637_122114540235564295"
 }
