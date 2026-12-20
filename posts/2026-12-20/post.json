@@ -3,7 +3,7 @@
   "verse": "John 1:14",
   "translation": "ASV",
   "palette": "Sun · Walnut",
-  "status": "approved",
+  "status": "posted",
   "slides": [
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-20/slide-01.jpg",
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-20/slide-02.jpg",
@@ -15,5 +15,10 @@
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-20/slide-08.jpg",
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-20/slide-09.jpg"
   ],
-  "caption": "“And the Word became flesh, and dwelt among us (and we beheld his glory, glory as of the only begotten from the Father), full of grace and truth.”\nJohn 1:14"
+  "caption": "“And the Word became flesh, and dwelt among us (and we beheld his glory, glory as of the only begotten from the Father), full of grace and truth.”\nJohn 1:14",
+  "posted_at": "2026-12-20T12:11:27+0000",
+  "instagram_media_id": "18138297043839953",
+  "instagram_permalink": "https://www.instagram.com/p/DhK34aoBjbF/",
+  "facebook_post_id": "1472642912605637_122114864235564295",
+  "note": "Instagram publish returned 'action is blocked' but /media confirmed the post live; not retried."
 }
