@@ -3,7 +3,7 @@
   "verse": "Luke 1:46–47",
   "translation": "ASV",
   "palette": "Mon · Sage",
-  "status": "approved",
+  "status": "posted",
   "slides": [
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-21/slide-01.jpg",
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-21/slide-02.jpg",
@@ -15,5 +15,10 @@
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-21/slide-08.jpg",
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-21/slide-09.jpg"
   ],
-  "caption": "“My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.”\nLuke 1:46–47"
+  "caption": "“My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.”\nLuke 1:46–47",
+  "posted_at": "2026-12-21T12:11:29+0000",
+  "instagram_media_id": "18152353807586422",
+  "instagram_permalink": "https://www.instagram.com/p/DhNcrbEBEnU/",
+  "facebook_post_id": "1472642912605637_122115188025564295",
+  "note": "Instagram publish returned 'action is blocked' but /media confirmed the post live; not retried."
 }
