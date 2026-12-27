@@ -3,7 +3,7 @@
   "verse": "Psalm 51:10",
   "translation": "ASV",
   "palette": "Sun · Walnut",
-  "status": "approved",
+  "status": "posted",
   "slides": [
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-27/slide-01.jpg",
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-27/slide-02.jpg",
@@ -15,5 +15,10 @@
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-27/slide-08.jpg",
     "https://raw.githubusercontent.com/jakekoretz/bible-backstory-media/main/posts/2026-12-27/slide-09.jpg"
   ],
-  "caption": "“Create in me a clean heart, O God; And renew a right spirit within me.”\nPsalm 51:10"
+  "caption": "“Create in me a clean heart, O God; And renew a right spirit within me.”\nPsalm 51:10",
+  "posted_at": "2026-12-27T12:11:40+0000",
+  "instagram_media_id": "18152919910571559",
+  "instagram_permalink": "https://www.instagram.com/p/Dhc5eLKh3b5/",
+  "facebook_post_id": "1472642912605637_122117212221564295",
+  "note": "Instagram publish returned 'action is blocked' but /media confirmed the post live; not retried."
 }
